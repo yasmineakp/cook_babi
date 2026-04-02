@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Menu Restaurant</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="premierpack.css">
+
+</head>
+<body>
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    
+    <span class="navbar-brand mb-0 h1">Cook_babi</span>
+
+  </div>
+</nav>
+
+<!-- ONGLET -->
+<ul class="nav nav-tabs justify-content-center bg-dark py-3">
+    <li class="nav-item">
+        <button class="nav-link active text-success" data-bs-toggle="tab" data-bs-target="#boissons">
+            Boissons
+        </button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link text-danger" data-bs-toggle="tab" data-bs-target="#plats">
+            Plats
+        </button>
+    </li>
+</ul>
+<div class="tab-content">
+
+<!-- ================= BOISSONS ================= -->
+<div class="tab-pane fade show active section-bg boissons-bg" id="boissons">
+<div class="overlay">
+
+<div class="container">
+<h1 class="text-center text-white mb-5">Boissons</h1>
+
+<div class="row">
+
+<div class="col-md-4 menu-column">
+<h3>Cocktails</h3>
+<div id="cocktails"></div>
+</div>
+
+<div class="col-md-4 menu-column">
+<h3>Bières</h3>
+<div id="bieres"></div>
+</div>
+
+<div class="col-md-4 menu-column">
+<h3>Spiritueux</h3>
+<div id="spiritueux"></div>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ================= PLATS ================= -->
+<div class="tab-pane fade section-bg plats-bg" id="plats">
+<div class="overlay">
+
+<div class="container">
+<h1 class="text-center text-white mb-5">Plats</h1>
+
+<div class="row">
+
+<div class="col-md-4 menu-column">
+<h3>Africains</h3>
+<div id="africains"></div>
+</div>
+
+<div class="col-md-4 menu-column">
+<h3>Européens</h3>
+<div id="europeens"></div>
+</div>
+
+<div class="col-md-4 menu-column">
+<h3>Fast Food</h3>
+<div id="fastfood"></div>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+
+</div>
+
+<!-- SCRIPT -->
+<script>
+
+// ===== BOISSONS =====
+const cocktails = [
+{nom:"Mojito", prix:4000},
+{nom:"Tequila Sunrise", prix:4500},
+{nom:"Pina Colada", prix:5000},
+{nom:"Blue Lagoon", prix:4800},
+{nom:"Sex on the Beach", prix:4500}
+];
+
+const bieres = [
+{nom:"Heineken", prix:2000},
+{nom:"Guinness", prix:2500},
+{nom:"Castel", prix:1500},
+{nom:"Desperados", prix:3000},
+{nom:"Corona", prix:3000}
+];
+
+const spiritueux = [
+{nom:"Jack Daniel’s", prix:5000},
+{nom:"Chivas Regal", prix:7000},
+{nom:"Hennessy", prix:8000},
+{nom:"Martini", prix:4000},
+{nom:"Vodka Absolut", prix:5000}
+];
+
+// ===== PLATS =====
+const africains = [
+{nom:"Attiéké poisson", prix:3000},
+{nom:"Garba", prix:1500},
+{nom:"Alloco poulet", prix:2500},
+{nom:"Kedjenou", prix:3500},
+{nom:"Foutou sauce graine", prix:3000}
+];
+
+const europeens = [
+{nom:"Steak frites", prix:6000},
+{nom:"Poulet rôti", prix:5000},
+{nom:"Spaghetti bolognaise", prix:4500},
+{nom:"Pizza", prix:5000},
+{nom:"Lasagnes", prix:5500}
+];
+
+const fastfood = [
+{nom:"Burger", prix:2500},
+{nom:"Tacos", prix:3000},
+{nom:"Sandwich", prix:2000},
+{nom:"Hot dog", prix:1500},
+{nom:"Shawarma", prix:2500}
+];
+
+// ===== FONCTION AFFICHAGE =====
+function afficher(liste, id){
+    const container = document.getElementById(id);
+    liste.forEach(item => {
+        container.innerHTML += `
+            <p>
+                <span>${item.nom}</span>
+                <span>${item.prix.toLocaleString()} FCFA</span>
+            </p>
+        `;
+    });
+}
+
+// ===== EXECUTION =====
+afficher(cocktails, "cocktails");
+afficher(bieres, "bieres");
+afficher(spiritueux, "spiritueux");
+
+afficher(africains, "africains");
+afficher(europeens, "europeens");
+afficher(fastfood, "fastfood");
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<footer class="footer">
+    <div class="footer-container">
+        
+        <div class="footer-box">
+            <h3>Cook_babi</h3>
+            <p>Une cuisine savoureuse, </p>
+            <p>péparée avec passion et des ingrédients frais.</p>
+        </div>
+
+
+        <div class="footer-box">
+            <h3>Contact</h3>
+            <p>📍 Abidjan, Côte d'Ivoire</p>
+            <p>📞 +225 00 00 00 00</p>
+            <p>✉️ contact@restaurant.com</p>
+        </div>
+
+       <div class="footer-box">
+        <h3>Suivez-Nous</h3>
+    <p><a href="https://www.facebook.com/monrestaurant.abidjan"><i class="fa-brands fa-facebook"></i>cook_babi_facebook</a><p></p>
+    <p><a href="https://www.instagram.com/mon_restaurant_ci"><i class="fa-brands fa-instagram"></i>cook_babi_instagram</a></p>
+    <a href="https://www.tiktok.com/@monrestaurantci"><i class="fa-brands fa-tiktok"></i>cook_babi_tiktok</a>
+</div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Mon Restaurant - Tous droits réservés</p>
+    </div>
+</footer>
+</body>
+</html>

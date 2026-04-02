@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+}
+
+.section-bg {
+    min-height: 100vh;
+   
+    background-position: center;
+    background-size: cover;
+     background-repeat: no-repeat;
+}
+.boissons-bg {
+    background-image: url('https://i.pinimg.com/736x/b1/ef/e1/b1efe157495989348f960ec9307d5a2d.jpg');
+}
+
+.plats-bg {
+    background-image: url('https://i.pinimg.com/736x/47/06/6c/47066ccfb40ce0b87e27828aa0760b42.jpg');
+}
+
+.overlay {
+    background: rgba(0,0,0,0.8);
+    padding: 50px 0;
+}
+
+.menu-column {
+    color: white;
+}
+
+.menu-column h3 {
+    border-bottom: 2px solid orange;
+    margin-bottom: 20px;
+}
+
+.menu-column p {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dotted gray;
+    padding: 5px 0;
+}
+
+.menu-column p:hover {
+    color: orange;
+    transform: translateX(5px);
+}.footer {
+    background: #111;
+    color: #fff;
+    padding: 40px 20px 10px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-box {
+    flex: 1;
+    min-width: 220px;
+    margin: 10px;
+}
+
+.footer-box h3 {
+    margin-bottom: 15px;
+    color: #f4a261;
+}
+
+.footer-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-box ul li {
+    margin-bottom: 8px;
+}
+
+.footer-box a {
+    color: #ddd;
+    text-decoration: none;
+}
+
+.footer-box a:hover {
+    color: #f4a261;
+}
+
+.footer-box a {
+    display: inline-block;
+    font-size: 14px;
+    color: white;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+
+.footer-box a:hover {
+    transform: scale(1.2);
+    color: #f4a261;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    border-top: 1px solid #333;
+    padding-top: 10px;
+    font-size: 14px;
+}
